@@ -24,16 +24,20 @@ The purpose of this document is to communicate the following:
 ---
 
 ## Overview
+BeakSpeak is an anonymous social network app, currently in mobile development. It is similar to YikYak with a focus on security and moderation.
+
+By the end of this year, the BeakSpeak team hopes to provide: an intuitive and pleasing interface on Android and iOS; an efficient, responsive, and secure experience; and above all, an app that truly makes you feel connected to Rice's pulse. We are optimistic an anonymous approach will achieve these ends.
+
+The web app of BeakSpeak went live May 2018; you can check it out at https://speak.riceapps.org.
 
 ---
 
 
+
 ## Context
 ### *Campus Problems*
-###### *Problems regarding Freedom of Expression on Campus*
-
 ###### *Problems regarding Connectedness of Campus*
-
+Even though the Rice student body is already tiny compared to other schools (most recent statistic is $3,893 undergrads-- that's smaller than my high school!), we have a tendency to restrict ourselves to even smaller subcultures, whether it be our residential college group, our study group, our church group, etc. Our social graph is sparse, with many disconnected nodes. BeakSpeak endeavors to form the edges. 
 ### *Overall Problem*
 ###### *Problem*
 
