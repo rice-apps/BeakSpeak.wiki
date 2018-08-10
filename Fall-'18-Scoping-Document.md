@@ -37,7 +37,7 @@ The web app of BeakSpeak went live May 2018; you can check it out at https://spe
 ## Context
 ### *Campus Problems*
 ###### *Problems regarding Connectedness of Campus*
-Even though the Rice student body is already tiny compared to other schools (most recent statistic is $3,893 undergrads-- that's smaller than my high school!), we have a tendency to restrict ourselves to even smaller subcultures, whether it be our residential college group, our study group, our church group, etc. Our social graph is sparse, with many disconnected nodes. BeakSpeak endeavors to form the edges. 
+Even though the Rice student body is already tiny compared to other schools (most recent statistic is 3,893 undergrads-- that's smaller than my high school!), we have a tendency to restrict ourselves to even smaller subcultures, whether it be our residential college group, our study group, our church group, etc. Our social graph is sparse, with many disconnected nodes. BeakSpeak endeavors to form the edges. 
 ### *Overall Problem*
 ###### *Problem*
 
