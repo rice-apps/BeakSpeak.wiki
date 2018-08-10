@@ -43,44 +43,35 @@ Even though the Rice student body is already tiny compared to other schools (mos
 ## BeakSpeak
 
 ## Mission and Motivation
+Our mission is to help the Rice community achieve the highest level of connectedness. Our motivation is the Rice community itself; the uniqueness that each of us bring to our social environment demands to be harvested, and it would be a shame if we lived as a university divided.
 
 ###### Users 
-
+All Rice students
 
 ###### Goals
 *Immediate Objective*   
-
+*Create a mobile app that allows any Rice student to log in from anywhere and post anonymously 
 *Long-Term Objective*
+*Form a secure platform that is adaptable to the needs of the people
 
-# Market Differentiator
-Currently, there exists several...
+## MVP Functional Scope
 
-## MVP Functionnal Scope
-
-The functional scope of this project and its MVP is focused on...
-
-Thus the functional scope of our MVP can be defined and broken down to the following: 
-
-As a Rice Student, 
-
+MVP for this project is a product that authenticates users, loads posts and comments, allows the creation of posts and comments, performs reacting/voting on posts, and finally a system of moderating posts. This product accomplishes the core of our mission, which is providing an anonymous, secure method for Rice students to let their thoughts be known to the entire community.
 
 ## Beyond MVP
 
+Immediately after, to improve the security of our app, we plan to implement automatic moderation measures. This could be in the form of using machine learning to identify abuse and execute the appropriate policy. Additonally, we would like to categorize posts by trending topics and allow uploading of pics, where any identity related artifact is censored.
 
 ## Team Organization and Responsibilities
 
-**Product Owner:** Noushin Quazi   
+**Team Lead:** Noushin Quazi   
 _Responsibilities:_ 
+*coordinate and delegate tasks to devs
+*explain the software's vision to devs
+*instruct in design thinking 
 
-**Scrum Master:** Rotational   
+**Developers:** Thera Fu, Parker Graham    
 _Responsibilities:_ 
-
-**Developers:** _Your Team Here_    
-_Responsibilities:_ 
-
-
-**Stakeholders:** 
-
+*research and implement the best solutions to given tasks
+*optimize current codebase
 ---
-
-# For Reference: 
