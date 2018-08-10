@@ -4,7 +4,6 @@ The purpose of this document is to communicate the following:
 1. The problem 
 2. Problem scope
 3. The immediate and extended goals of this project
-4. Differentiator from Market Alternatives
 5. The functional scope of this anonymous message board platform
 
 ---
