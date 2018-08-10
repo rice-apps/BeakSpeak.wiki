@@ -50,9 +50,9 @@ All Rice students
 
 ###### Goals
 *Immediate Objective*   
-*Create a mobile app that allows any Rice student to log in from anywhere and post anonymously 
-*Long-Term Objective*
-*Form a secure platform that is adaptable to the needs of the people
+* Create a mobile app that allows any Rice student to log in from anywhere and post anonymously 
+* Long-Term Objective*
+* Form a secure platform that is adaptable to the needs of the people
 
 ## MVP Functional Scope
 
@@ -66,12 +66,12 @@ Immediately after, to improve the security of our app, we plan to implement auto
 
 **Team Lead:** Noushin Quazi   
 _Responsibilities:_ 
-*coordinate and delegate tasks to devs
-*explain the software's vision to devs
-*instruct in design thinking 
+* coordinate and delegate tasks to devs
+* explain the software's vision to devs
+* instruct in design thinking 
 
 **Developers:** Thera Fu, Parker Graham    
 _Responsibilities:_ 
-*research and implement the best solutions to given tasks
-*optimize current codebase
+* research and implement the best solutions to given tasks
+* optimize current codebase
 ---
