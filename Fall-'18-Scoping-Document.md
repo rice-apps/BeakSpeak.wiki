@@ -50,9 +50,12 @@ All Rice students
 
 ###### Goals
 *Immediate Objective*   
-* Create a mobile app that allows any Rice student to log in from anywhere and post anonymously 
-* Long-Term Objective*
-* Form a secure platform that is adaptable to the needs of the people
+
+Create a mobile app that allows any Rice student to log in from anywhere and post anonymously
+ 
+*Long-Term Objective*
+
+Form a secure platform that is adaptable to the needs of the people
 
 ## MVP Functional Scope
 
