@@ -12,8 +12,6 @@ The purpose of this document is to communicate the following:
   * [Overview](#Overview) 
   * [Context](#Context)
     * [Campus Problems](###CampusProblems)
-    * [Problem](#Problem)
-    * [Problem Scope](#ProblemScope)
   * [BeakSpeak](#BeakSpeak)
     * [Users](#Users)
     * [Motivation](#Motivation)
